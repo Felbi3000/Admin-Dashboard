@@ -32,8 +32,8 @@ body {
 
 /* 6. Improve media defaults */
 img, picture, video, canvas, svg {
-  display: block;
   max-width: 1em;
+  min-width: 1em;
 }
 
 /* 7. Inherit fonts for form controls */
@@ -67,7 +67,7 @@ body {
 
 a, a:hover, a:visited, a:link, a:active {
   text-decoration: none;
-  color: inherit;
+  color: inherit;  
 }
 
 .main {
@@ -83,6 +83,7 @@ a, a:hover, a:visited, a:link, a:active {
   background-color: lightblue;
   flex-direction: column;
   color: #000;
+  
 }
 
 .nav img {
@@ -114,8 +115,38 @@ nav a {
 }
 
 .top {
+  z-index: 1;
   grid-column: 2 / 3;
   grid-row: 1 / 2;
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, .4);
+}
+
+.topFirst {
+  display: flex;
+  justify-content: space-between;
+}
+
+.topSecond {
+  display: flex;
+  justify-content: space-between;
+}
+
+.search {
+  display: flex;
+  
+}
+
+.search a img {
+  width: 40px; 
+  height: 40px;
+  object-fit:cover;
+}
+
+.userSettings {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 10px;
 }
 
 .content {
@@ -123,4 +154,33 @@ nav a {
   grid-row: 2 / 3;
   display: grid;
   grid: 3fr 1fr / 1fr 1fr;
+  background-color: azure;
+  padding: 1em;
 }
+
+.box {
+  background-color: white;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, .5);
+  border-radius: .3em;
+  padding: 1em;
+  margin: 1em;
+}
+
+.projects {
+  grid-column: 1;
+}
+
+.announcements {
+
+}
+
+.project {
+  border-left: .5em solid red ;
+}
+
+.projectActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.projectActions
