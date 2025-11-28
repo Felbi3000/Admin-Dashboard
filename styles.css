@@ -119,11 +119,13 @@ nav a {
   grid-column: 2 / 3;
   grid-row: 1 / 2;
   box-shadow: 0px 5px 5px rgba(0, 0, 0, .4);
+  padding: 2em;
 }
 
 .topFirst {
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 
 .topSecond {
@@ -137,9 +139,10 @@ nav a {
 }
 
 .search a img {
-  width: 40px; 
-  height: 40px;
-  object-fit:cover;
+  width: 1.5em; 
+  height: 1.5em;
+  vertical-align: middle;
+  
 }
 
 .userSettings {
@@ -149,11 +152,19 @@ nav a {
   gap: 10px;
 }
 
+.userActions button {
+  border: .1em solid black;
+  border-radius: 20px;
+  background-color: cadetblue;
+  padding: .4em;
+}
+
 .content {
   grid-column: 2 / 3;
+  
   grid-row: 2 / 3;
   display: grid;
-  grid: 3fr 1fr / 1fr 1fr;
+  grid: 1fr 1fr / 2fr 1fr;
   background-color: azure;
   padding: 1em;
 }
@@ -167,12 +178,19 @@ nav a {
 }
 
 .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Adjust min-width as needed */
+  gap: 1em;
   grid-column: 1;
+  grid-row: span 2;
+  align-items: start;
 }
 
-.announcements {
-
+.projects h2 {
+  grid-column: 1 / -1; /* Span full width */
+  
 }
+
 
 .project {
   border-left: .5em solid red ;
@@ -181,6 +199,15 @@ nav a {
 .projectActions {
   display: flex;
   justify-content: flex-end;
+  gap: 1em;
 }
+.announcements {
+grid-column: 2;
+grid-row: 1;
 
-.projectActions
+}
+.trending {
+  grid-column: 2;
+  grid-row: 2;
+
+}
